@@ -1,0 +1,22 @@
+{
+  "hit": {
+    "subtitle": "subtitles.myvisuals.hit",
+    "sounds": [ { "name": "entity.experience_orb.pickup", "type": "event", "pitch": 0.8, "volume": 0.7 } ]
+  },
+  "crit": {
+    "subtitle": "subtitles.myvisuals.crit",
+    "sounds": [ { "name": "entity.player.attack.crit", "type": "event", "pitch": 1.2, "volume": 0.8 } ]
+  },
+  "kill": {
+    "subtitle": "subtitles.myvisuals.kill",
+    "sounds": [ { "name": "entity.player.levelup", "type": "event", "pitch": 0.9, "volume": 0.6 } ]
+  },
+  "totem": {
+    "subtitle": "subtitles.myvisuals.totem",
+    "sounds": [ { "name": "item.totem.use", "type": "event", "pitch": 1.0, "volume": 0.5 } ]
+  },
+  "death": {
+    "subtitle": "subtitles.myvisuals.death",
+    "sounds": [ { "name": "entity.wither.death", "type": "event", "pitch": 1.2, "volume": 0.35 } ]
+  }
+}
